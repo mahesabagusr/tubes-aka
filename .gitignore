@@ -1,0 +1,30 @@
+# Compiled executables
+*.exe
+*.out
+*.app
+
+# Object files
+*.o
+*.obj
+
+# Generated CSV files
+*.csv
+
+# IDE and editor files
+.vscode/
+.vs/
+*.code-workspace
+
+# Build directories
+build/
+bin/
+obj/
+
+# Windows specific
+Thumbs.db
+Desktop.ini
+
+# Backup files
+*~
+*.bak
+*.swp
